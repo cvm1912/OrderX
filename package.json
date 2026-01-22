@@ -1,5 +1,6 @@
 {
   "dependencies": {
-    "@pusher/push-notifications-server": "^1.2.7"
+    "@pusher/push-notifications-server": "^1.2.7",
+    "cors": "^2.8.5"
   }
 }
